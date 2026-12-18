@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.desmondx80.omaavaruus",
+      "sha256_cert_fingerprints": [
+        "08:D1:CD:F6:36:DA:25:88:A8:8A:5F:18:C7:4E:3B:E2:3F:9B:EA:75:8D:76:7C:70:5D:2D:4B:07:22:EC:78:D3"
+      ]
+    }
+  }
+]
